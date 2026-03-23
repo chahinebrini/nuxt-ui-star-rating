@@ -1,6 +1,6 @@
 {
     "name": "nuxt-ui-star-rating",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Fractional, interactive star rating component for NuxtUI — the missing piece.",
     "keywords": [
         "nuxt",
