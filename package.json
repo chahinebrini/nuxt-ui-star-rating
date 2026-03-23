@@ -1,0 +1,29 @@
+{
+    "name": "nuxt-ui-star-rating",
+    "version": "1.0.0",
+    "description": "Fractional, interactive star rating component for NuxtUI — the missing piece.",
+    "keywords": [
+        "nuxt",
+        "nuxtui",
+        "nuxt-ui",
+        "vue",
+        "star-rating",
+        "rating",
+        "component",
+        "tailwind"
+    ],
+    "author": "Chahine Brini <hello@chahine-brini.com> (https://chahine-brini.com)",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/chahine-brini/nuxt-ui-star-rating.git"
+    },
+    "homepage": "https://chahine-brini.com",
+    "bugs": {
+        "url": "https://github.com/chahine-brini/nuxt-ui-star-rating/issues"
+    },
+    "files": [
+        "components",
+        "nuxt.config.ts"
+    ]
+}
