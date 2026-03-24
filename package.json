@@ -16,11 +16,11 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/chahine-brini/nuxt-ui-star-rating.git"
+        "url": "https://github.com/RaynisDev/nuxt-ui-star-rating.git"
     },
     "homepage": "https://chahine-brini.com",
     "bugs": {
-        "url": "https://github.com/chahine-brini/nuxt-ui-star-rating/issues"
+        "url": "https://github.com/RaynisDev/nuxt-ui-star-rating/issues"
     },
     "files": [
         "components",
